@@ -1,0 +1,21 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/handwriting-md/main/schema/handwriting-md.schema.json",
+  "title": "מילים ראשונות",
+  "name": "נועה",
+  "script": "hebrew",
+  "level": "words",
+  "size": "medium",
+  "lines": [
+    "שלום",
+    "בית",
+    "ספר",
+    "שמש",
+    "מים",
+    "ילדה",
+    "חתול",
+    "גשם"
+  ],
+  "theme": "ink",
+  "paper": "a4",
+  "lang": "he"
+}

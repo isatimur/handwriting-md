@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حروف الباء إلى الدال</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400..700&amp;family=Besley:ital,wght@0,400..700;1,400..700&amp;family=Noto+Serif:wght@400..700&amp;display=swap">
+<style>
+@page{size:210mm 297mm;margin:0}
+:root{--page-w:210mm;--page-h:297mm}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#e6e9ee;min-height:100vh;display:flex;flex-wrap:wrap;gap:32px;justify-content:center;align-items:flex-start;padding:32px 16px}
+.sheet{position:relative;flex:none;width:var(--w);height:var(--h);overflow:hidden;display:flex;flex-direction:column;
+  padding:13mm 15mm 10mm;background:var(--paper,#fff);color:var(--ink,#1a1a1a);
+  box-shadow:0 1px 2px rgba(0,0,0,.08),0 14px 36px rgba(0,0,0,.14);break-after:page;break-inside:avoid}
+.sheet:last-of-type{break-after:auto}
+.sheet-head{flex:none;height:27mm;display:flex;flex-direction:column;position:relative}
+.head-top{display:flex;align-items:baseline;justify-content:space-between;gap:6mm}
+.sheet-title{font-size:17pt;line-height:1.15;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;padding-block:.5mm}
+.sheet-kind{flex:none;font-size:9pt;white-space:nowrap}
+.head-fields{display:flex;gap:8mm;margin-top:auto;padding-bottom:5mm;font-size:9pt}
+.field{display:flex;align-items:baseline;gap:2mm;flex:3 1 0;min-width:0}
+.field-date{flex:2 1 0}
+.field-label{flex:none}
+.field-line{flex:1 1 auto;min-width:0;height:6.5mm;border-bottom:.25mm solid currentColor;display:flex;align-items:flex-end;overflow:hidden}
+.field-value{font-family:var(--script-font),sans-serif;font-weight:var(--script-weight);font-size:13pt;line-height:1.1;padding-inline:1.5mm;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rows{flex:1 1 auto;min-height:0;position:relative}
+.row{display:block;position:relative}
+.row-svg{display:block;overflow:hidden}
+.sheet-foot{flex:none;height:9mm;display:flex;align-items:flex-end;justify-content:space-between;gap:6mm;font-size:7.5pt;white-space:nowrap}
+.glyph{font-family:var(--script-font),sans-serif;font-weight:var(--script-weight)}
+.model{fill:var(--ink,#1a1a1a)}
+.trace{fill:var(--trace-fill,var(--paper,#fff));stroke:var(--trace,#4a4f57);stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill}
+.fade-2{opacity:.8}.fade-3{opacity:.62}.fade-4{opacity:.48}.fade-5{opacity:.38}
+.g{fill:none;stroke:var(--guide,#8fa3b8);stroke-width:.25}
+.g-asc{stroke-dasharray:1.8 1.3}
+.g-xh{stroke-dasharray:.01 1.1;stroke-linecap:round;stroke-width:.4}
+.g-base{stroke:var(--base,#4a5d73);stroke-width:.4}
+.g-desc{stroke-width:.18}
+.g-lim{stroke-dasharray:1.8 1.3;stroke-width:.2}
+.z{fill:none}
+.band{fill:var(--band,#eef3f8)}
+.cell{fill:var(--cell,#fff);stroke:var(--base,#4a5d73);stroke-width:.35}
+.cross{fill:none;stroke:var(--guide,#8fa3b8);stroke-width:.2;stroke-dasharray:1 1}
+.no{font-size:3.1px;fill:var(--base,#4a5d73);text-anchor:middle}
+.no-badge{fill:none}
+.lbl{font-size:2.15px;fill:var(--base,#4a5d73)}
+.preview{display:flex;flex-direction:column;align-items:center;gap:12px}
+.preview .sheet{zoom:.5}
+.preview figcaption{font:500 14px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c}
+.preview figcaption span{color:#5f6368;font-weight:400}
+@media print{
+  html,body{width:var(--page-w)}
+  body{background:none;padding:0;display:block;min-height:0}
+  .sheet{box-shadow:none}
+  .preview .sheet{zoom:1}
+  .preview figcaption{display:none}
+}
+
+.theme-primer{--paper:#fffefb;--ink:#231f20;--trace:#3d3839;--guide:#27509b;--base:#27509b;--band:#eef1f9;--cell:#fffefb;
+  font-family:"Besley","Noto Serif",var(--script-font),Georgia,serif;color:#231f20}
+.theme-primer .head-top{flex-direction:column;align-items:center;gap:.6mm;border-top:.9mm double #231f20;border-bottom:.9mm double #231f20;padding:1.6mm 0 1.8mm}
+.theme-primer .sheet-title{font-weight:700;font-size:15pt;letter-spacing:.01em;max-width:100%;order:2;padding-block:0}
+.theme-primer .sheet-kind{font-size:6.8pt;letter-spacing:.24em;text-transform:uppercase;color:#c8323c;font-weight:600;order:1}
+.theme-primer .head-fields{font-style:italic;padding-bottom:4.2mm}
+.theme-primer .field-line{border-bottom:.25mm solid #231f20;height:5.5mm}
+.theme-primer .field-value{font-style:normal;font-size:12pt}
+.theme-primer .g-asc{stroke-dasharray:none;stroke-width:.3}
+.theme-primer .g-xh{stroke:#c8323c;stroke-dasharray:1.6 1.1;stroke-linecap:butt;stroke-width:.28}
+.theme-primer .g-base{stroke-width:.45}
+.theme-primer .g-desc{stroke-width:.2;stroke-dasharray:.5 .8}
+.theme-primer .g-lim{stroke:#c8323c}
+.theme-primer .cross{stroke:#c8323c}
+.theme-primer .no{font-family:"Besley",serif;font-style:italic;font-weight:600;fill:#231f20;font-size:3.3px}
+.theme-primer .lbl{font-family:"Besley",serif;font-style:italic;fill:#231f20}
+.theme-primer .sheet-foot{font-size:7pt;letter-spacing:.14em;text-transform:uppercase;border-top:.25mm solid #231f20;padding-top:1.5mm;align-items:center;height:5.5mm;margin-top:3.5mm}
+
+</style>
+</head>
+<body>
+<section class="sheet theme-primer guide-band" lang="ar" dir="rtl" data-script="arabic" style="--w:210mm;--h:297mm;--script-font:'Noto Naskh Arabic';--script-weight:500">
+<header class="sheet-head">
+<div class="head-top"><h1 class="sheet-title" dir="auto"><span>حروف الباء إلى الدال</span></h1><p class="sheet-kind">ورقة تدريب</p></div>
+<div class="head-fields"><p class="field field-name"><span class="field-label">الاسم</span><span class="field-line"><span class="field-value" dir="auto">ليلى</span></span></p><p class="field field-date"><span class="field-label">التاريخ</span><span class="field-line"></span></p></div>
+</header>
+<div class="rows">
+<div class="row row-copy" style="height:31.843mm"><svg class="row-svg" width="180mm" height="30.343mm" viewBox="0 0 180 30.343"><rect class="band" x="0" y="8.914" width="167" height="9"/><line class="g g-lim" x1="0" x2="167" y1="1.2" y2="1.2"/><line class="g g-base" x1="0" x2="167" y1="17.914" y2="17.914"/><line class="g g-lim" x1="0" x2="167" y1="25.629" y2="25.629"/><circle class="no-badge" cx="175" cy="13.414" r="3.1"/><text class="no" x="175" y="14.514">1</text><text class="glyph model" x="165" y="17.914" font-size="21.429" data-max="31.071" direction="rtl">ب</text><text class="glyph trace fade-1" x="128.571" y="17.914" font-size="21.429" data-max="31.071" direction="rtl" stroke-width="1.286" stroke-dasharray="0.01 1.864">ب</text><text class="glyph trace fade-2" x="92.143" y="17.914" font-size="21.429" data-max="31.071" direction="rtl" stroke-width="1.286" stroke-dasharray="0.01 1.864">ب</text></svg></div>
+<div class="row row-copy" style="height:31.843mm"><svg class="row-svg" width="180mm" height="30.343mm" viewBox="0 0 180 30.343"><rect class="band" x="0" y="8.914" width="167" height="9"/><line class="g g-lim" x1="0" x2="167" y1="1.2" y2="1.2"/><line class="g g-base" x1="0" x2="167" y1="17.914" y2="17.914"/><line class="g g-lim" x1="0" x2="167" y1="25.629" y2="25.629"/><circle class="no-badge" cx="175" cy="13.414" r="3.1"/><text class="no" x="175" y="14.514">2</text><text class="glyph model" x="165" y="17.914" font-size="21.429" data-max="31.071" direction="rtl">ت</text><text class="glyph trace fade-1" x="128.571" y="17.914" font-size="21.429" data-max="31.071" direction="rtl" stroke-width="1.286" stroke-dasharray="0.01 1.864">ت</text><text class="glyph trace fade-2" x="92.143" y="17.914" font-size="21.429" data-max="31.071" direction="rtl" stroke-width="1.286" stroke-dasharray="0.01 1.864">ت</text></svg></div>
+<div class="row row-copy" style="height:31.843mm"><svg class="row-svg" width="180mm" height="30.343mm" viewBox="0 0 180 30.343"><rect class="band" x="0" y="8.914" width="167" height="9"/><line class="g g-lim" x1="0" x2="167" y1="1.2" y2="1.2"/><line class="g g-base" x1="0" x2="167" y1="17.914" y2="17.914"/><line class="g g-lim" x1="0" x2="167" y1="25.629" y2="25.629"/><circle class="no-badge" cx="175" cy="13.414" r="3.1"/><text class="no" x="175" y="14.514">3</text><text class="glyph model" x="165" y="17.914" font-size="21.429" data-max="31.071" direction="rtl">ث</text><text class="glyph trace fade-1" x="128.571" y="17.914" font-size="21.429" data-max="31.071" direction="rtl" stroke-width="1.286" stroke-dasharray="0.01 1.864">ث</text><text class="glyph trace fade-2" x="92.143" y="17.914" font-size="21.429" data-max="31.071" direction="rtl" stroke-width="1.286" stroke-dasharray="0.01 1.864">ث</text></svg></div>
+<div class="row row-copy" style="height:31.843mm"><svg class="row-svg" width="180mm" height="30.343mm" viewBox="0 0 180 30.343"><rect class="band" x="0" y="8.914" width="167" height="9"/><line class="g g-lim" x1="0" x2="167" y1="1.2" y2="1.2"/><line class="g g-base" x1="0" x2="167" y1="17.914" y2="17.914"/><line class="g g-lim" x1="0" x2="167" y1="25.629" y2="25.629"/><circle class="no-badge" cx="175" cy="13.414" r="3.1"/><text class="no" x="175" y="14.514">4</text><text class="glyph model" x="165" y="17.914" font-size="21.429" data-max="31.071" direction="rtl">ج</text><text class="glyph trace fade-1" x="128.571" y="17.914" font-size="21.429" data-max="31.071" direction="rtl" stroke-width="1.286" stroke-dasharray="0.01 1.864">ج</text><text class="glyph trace fade-2" x="92.143" y="17.914" font-size="21.429" data-max="31.071" direction="rtl" stroke-width="1.286" stroke-dasharray="0.01 1.864">ج</text></svg></div>
+<div class="row row-copy" style="height:31.843mm"><svg class="row-svg" width="180mm" height="30.343mm" viewBox="0 0 180 30.343"><rect class="band" x="0" y="8.914" width="167" height="9"/><line class="g g-lim" x1="0" x2="167" y1="1.2" y2="1.2"/><line class="g g-base" x1="0" x2="167" y1="17.914" y2="17.914"/><line class="g g-lim" x1="0" x2="167" y1="25.629" y2="25.629"/><circle class="no-badge" cx="175" cy="13.414" r="3.1"/><text class="no" x="175" y="14.514">5</text><text class="glyph model" x="165" y="17.914" font-size="21.429" data-max="31.071" direction="rtl">ح</text><text class="glyph trace fade-1" x="128.571" y="17.914" font-size="21.429" data-max="31.071" direction="rtl" stroke-width="1.286" stroke-dasharray="0.01 1.864">ح</text><text class="glyph trace fade-2" x="92.143" y="17.914" font-size="21.429" data-max="31.071" direction="rtl" stroke-width="1.286" stroke-dasharray="0.01 1.864">ح</text></svg></div>
+<div class="row row-copy" style="height:31.843mm"><svg class="row-svg" width="180mm" height="30.343mm" viewBox="0 0 180 30.343"><rect class="band" x="0" y="8.914" width="167" height="9"/><line class="g g-lim" x1="0" x2="167" y1="1.2" y2="1.2"/><line class="g g-base" x1="0" x2="167" y1="17.914" y2="17.914"/><line class="g g-lim" x1="0" x2="167" y1="25.629" y2="25.629"/><circle class="no-badge" cx="175" cy="13.414" r="3.1"/><text class="no" x="175" y="14.514">6</text><text class="glyph model" x="165" y="17.914" font-size="21.429" data-max="31.071" direction="rtl">خ</text><text class="glyph trace fade-1" x="128.571" y="17.914" font-size="21.429" data-max="31.071" direction="rtl" stroke-width="1.286" stroke-dasharray="0.01 1.864">خ</text><text class="glyph trace fade-2" x="92.143" y="17.914" font-size="21.429" data-max="31.071" direction="rtl" stroke-width="1.286" stroke-dasharray="0.01 1.864">خ</text></svg></div>
+<div class="row row-copy" style="height:31.843mm"><svg class="row-svg" width="180mm" height="30.343mm" viewBox="0 0 180 30.343"><rect class="band" x="0" y="8.914" width="167" height="9"/><line class="g g-lim" x1="0" x2="167" y1="1.2" y2="1.2"/><line class="g g-base" x1="0" x2="167" y1="17.914" y2="17.914"/><line class="g g-lim" x1="0" x2="167" y1="25.629" y2="25.629"/><circle class="no-badge" cx="175" cy="13.414" r="3.1"/><text class="no" x="175" y="14.514">7</text><text class="glyph model" x="165" y="17.914" font-size="21.429" data-max="31.071" direction="rtl">د</text><text class="glyph trace fade-1" x="128.571" y="17.914" font-size="21.429" data-max="31.071" direction="rtl" stroke-width="1.286" stroke-dasharray="0.01 1.864">د</text><text class="glyph trace fade-2" x="92.143" y="17.914" font-size="21.429" data-max="31.071" direction="rtl" stroke-width="1.286" stroke-dasharray="0.01 1.864">د</text></svg></div>
+</div>
+<footer class="sheet-foot"><span class="foot-left">العربية</span><span class="foot-right"></span></footer>
+</section>
+<script>(function(){function fit(){var min=1;document.querySelectorAll('text[data-max]').forEach(function(t){var fs=t.getAttribute('data-fs');if(!fs){fs=t.getAttribute('font-size');t.setAttribute('data-fs',fs);}t.setAttribute('font-size',fs);var w=t.getComputedTextLength(),max=+t.getAttribute('data-max');if(w>max){var s=Math.floor(max/w*1000)/1000;t.setAttribute('font-size',(fs*s).toFixed(3));if(s<min)min=s;}});var r=document.documentElement;r.setAttribute('data-min-scale',String(min));r.setAttribute('data-fit',min<0.5?'overflow':'ok');}
+function go(){if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);else fit();}
+go();addEventListener('load',go);addEventListener('beforeprint',fit);})();</script>
+</body>
+</html>

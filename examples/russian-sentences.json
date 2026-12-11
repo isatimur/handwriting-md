@@ -1,0 +1,16 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/handwriting-md/main/schema/handwriting-md.schema.json",
+  "title": "Короткие предложения",
+  "name": "Алёна",
+  "script": "cyrillic-cursive",
+  "level": "sentences",
+  "size": "medium",
+  "lines": [
+    "Мама мыла раму.",
+    "Кот спит на окне.",
+    "У дома клён."
+  ],
+  "theme": "primer",
+  "paper": "a4",
+  "lang": "ru"
+}

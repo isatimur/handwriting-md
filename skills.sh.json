@@ -1,0 +1,10 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "Handwriting",
+      "description": "Give your agent letters, words or a sentence, get practice sheets to trace and write.",
+      "skills": ["handwriting-md"]
+    }
+  ]
+}

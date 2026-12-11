@@ -1,0 +1,14 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/handwriting-md/main/schema/handwriting-md.schema.json",
+  "title": "Letters a to i",
+  "name": "Mira",
+  "script": "latin-print",
+  "level": "letters",
+  "size": "large",
+  "lines": [
+    "a b c d e f g h i"
+  ],
+  "theme": "notebook",
+  "paper": "a4",
+  "lang": "en"
+}

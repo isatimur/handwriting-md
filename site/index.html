@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Handwriting · Give your agent letters, words or a sentence, get practice sheets to trace and write.</title>
+<meta name="description" content="Give your agent letters, words or a sentence, get practice sheets to trace and write. Nine scripts, five themes. An open-source agent skill and zero-dependency Node CLI.">
+<link rel="canonical" href="https://isatimur.github.io/handwriting-md/">
+<meta name="theme-color" content="#d9eafa">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Handwriting">
+<meta property="og:description" content="Give your agent letters, words or a sentence, get practice sheets to trace and write.">
+<meta property="og:url" content="https://isatimur.github.io/handwriting-md/">
+<meta property="og:image" content="https://isatimur.github.io/handwriting-md/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Handwriting: trace it, then write. Two practice sheets on sky-blue notebook paper.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400..700&amp;family=Nunito:wght@400..800&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<main id="main">
+  <section class="hero">
+    <div class="hero-inner">
+      <header class="top">
+        <a class="wordmark" href="./" aria-label="handwriting-md home"><span class="tile" aria-hidden="true">h</span>handwriting-md</a>
+        <nav class="topnav" aria-label="Main"><a href="#examples">Examples</a><a href="#install">Install</a><a href="https://github.com/isatimur/handwriting-md">GitHub</a></nav>
+      </header>
+      <div class="hero-copy">
+        <h1>Trace it, then <span class="marker">write.</span></h1>
+        <p class="lede">Give your agent letters, words or a sentence, get practice sheets to trace and write.</p>
+        <div class="cta">
+          <a class="btn" href="#install">Try the CLI</a>
+          <a class="btn btn-quiet" href="https://github.com/isatimur/handwriting-md">View on GitHub</a>
+        </div>
+        <ul class="ticks"><li>Open-source agent skill</li><li>Zero-dependency CLI</li></ul>
+        <p class="one-liner"><code>npx skills add isatimur/handwriting-md</code></p>
+      </div>
+      <div class="hero-art">
+        <a class="paper paper-back" href="examples/arabic-letters-notebook.html"><img src="shots/hero-arabic-letters.jpg" width="1191" height="1685" alt="An Arabic practice sheet: each letter stands at the right of its row, on a blue baseline band, with dotted copies to its left"></a>
+        <a class="paper paper-front" href="examples/first-letters-notebook.html"><img src="shots/hero-first-letters.jpg" width="1191" height="1685" alt="A Latin practice sheet for Mira: the letters a to i, each row with a solid letter, three dotted letters to trace and empty lines to write on"></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <h2 id="how-title">How it works</h2>
+      <ol class="steps">
+        <li>
+          <h3>Ask your agent</h3>
+          <p class="ask">“Make a tracing sheet for Mira: the letters a to i, big, in print.”</p>
+          <p>Give it letters, words or a sentence. It asks only for what is missing.</p>
+        </li>
+        <li>
+          <h3>Pick a look</h3>
+          <p>The agent writes a small JSON file, checks it, and shows your text in three themes side by side.</p>
+        </li>
+        <li>
+          <h3>Print and trace</h3>
+          <p>You get one HTML file sized for A4 or US Letter. Open it, print it, hand over a pencil.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="rows" class="band" aria-labelledby="rows-title">
+    <div class="wrap">
+      <h2 id="rows-title">Guide lines that fit the script</h2>
+      <p class="section-lede">Every row fades from a solid model to dotted letters to empty space. These are real rows from the sheets.</p>
+      <div class="rows">
+        <figure>
+          <img src="shots/row-first-letters.jpg" width="1023" height="138" loading="lazy" alt="A Latin row: a solid letter b, three dotted letters, then empty guide lines">
+          <figcaption><b>Latin, Cyrillic, Greek</b> Four lines: ascender, x-height, baseline and descender. Print or cursive.</figcaption>
+        </figure>
+        <figure>
+          <img src="shots/row-arabic-letters.jpg" width="1023" height="174" loading="lazy" alt="An Arabic row that starts on the right: a solid letter, two dotted letters, then an empty baseline band">
+          <figcaption><b>Arabic, Hebrew</b> A baseline band. Rows start on the right, and Arabic words keep their joined forms.</figcaption>
+        </figure>
+        <figure>
+          <img src="shots/row-hiragana-rows.jpg" width="1023" height="102" loading="lazy" alt="A hiragana row: eleven squares with a cross guide, one solid character, four dotted ones, then empty squares">
+          <figcaption><b>Hiragana, katakana</b> Square boxes with a cross guide, one character per box.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="themes" aria-labelledby="themes-title">
+    <div class="wrap">
+      <h2 id="themes-title">Five themes</h2>
+      <p class="section-lede">Every image here is real output from the engine. Open one to see the sheet itself.</p>
+      <div class="themes">
+        <figure>
+          <a href="examples/first-letters-notebook.html"><img src="shots/first-letters.jpg" width="1191" height="1685" loading="lazy" alt="Notebook theme: sky-blue guide lines, a pink margin line and a title with yellow marker under it"></a>
+          <figcaption><b>notebook</b> Sky-blue rules and a stroke of yellow marker.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/cursive-words-primer.html"><img src="shots/cursive-words.jpg" width="1191" height="1685" loading="lazy" alt="Primer theme: cursive weather words under a centred serif masthead, with blue lines and a red dashed midline"></a>
+          <figcaption><b>primer</b> An old exercise book with a red midline.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/arabic-letters-meadow.html"><img src="shots/arabic-letters.jpg" width="1191" height="1685" loading="lazy" alt="Meadow theme: Arabic letters on green bands, with a yellow sun in the corner of the header"></a>
+          <figcaption><b>meadow</b> Sky, grass and soil show where each letter sits.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/hiragana-rows-crayon.html"><img src="shots/hiragana-rows.jpg" width="1191" height="1685" loading="lazy" alt="Crayon theme: hiragana in teal squares, a coral title block and row numbers in coloured discs"></a>
+          <figcaption><b>crayon</b> Loud colours for first letters.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/hebrew-words-ink.html"><img src="shots/hebrew-words.jpg" width="1191" height="1685" loading="lazy" alt="Ink theme: Hebrew words in black only, under a heavy top bar with monospace labels"></a>
+          <figcaption><b>ink</b> Black only, for a laser printer or a photocopier.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="examples" class="band" aria-labelledby="examples-title">
+    <div class="wrap">
+      <h2 id="examples-title">Examples</h2>
+      <p class="section-lede">Eight sheets in nine scripts. The names on them are invented.</p>
+      <ul class="examples">
+        <li><a href="examples/first-letters-notebook.html"><span class="glyph" lang="en">Aa</span><b>Latin print</b> Letters a to i</a></li>
+        <li><a href="examples/cursive-words-primer.html"><span class="glyph glyph-cursive" lang="en">sun</span><b>Latin cursive</b> Weather words</a></li>
+        <li><a href="examples/russian-sentences-primer.html"><span class="glyph" lang="ru">Жж</span><b>Cyrillic cursive</b> Short sentences</a></li>
+        <li><a href="examples/greek-alphabet-meadow.html"><span class="glyph" lang="el">Ωω</span><b>Greek</b> The alphabet, two pages</a></li>
+        <li><a href="examples/arabic-letters-meadow.html"><span class="glyph" lang="ar" dir="rtl">ب ت</span><b>Arabic</b> Seven letters</a></li>
+        <li><a href="examples/hebrew-words-ink.html"><span class="glyph" lang="he" dir="rtl">שלום</span><b>Hebrew</b> First words</a></li>
+        <li><a href="examples/hiragana-rows-crayon.html"><span class="glyph" lang="ja">あ</span><b>Hiragana</b> Two rows of the chart</a></li>
+        <li><a href="examples/katakana-words-notebook.html"><span class="glyph" lang="ja">ネコ</span><b>Katakana</b> Six words</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="install" class="install-band" aria-labelledby="install-title">
+    <div class="wrap">
+      <h2 id="install-title">Install</h2>
+      <div class="install">
+        <div>
+          <h3>Claude Code plugin</h3>
+          <pre><code>/plugin marketplace add isatimur/handwriting-md
+/plugin install handwriting-md@handwriting-md</code></pre>
+        </div>
+        <div>
+          <h3>Any agent, via skills.sh</h3>
+          <pre><code>npx skills add isatimur/handwriting-md</code></pre>
+        </div>
+        <div>
+          <h3>Command line</h3>
+          <pre><code>npx github:isatimur/handwriting-md render sheet.json --out sheet.html</code></pre>
+        </div>
+      </div>
+      <p class="note">Node 20 or newer. Nothing else to install. The sheets load their open-licensed teaching fonts from Google Fonts.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <p class="wordmark"><span class="marker">handwriting-md</span></p>
+    <p>Open source under the MIT licence. <a href="https://github.com/isatimur/handwriting-md">Source on GitHub</a>.</p>
+    <p>More agent skills: <a href="https://github.com/isatimur/presentation-md">presentation-md</a>, <a href="https://github.com/isatimur/menu-md">menu-md</a>, <a href="https://github.com/isatimur/invoice-md">invoice-md</a>, <a href="https://github.com/isatimur/certificate-md">certificate-md</a>.</p>
+  </div>
+</footer>
+</body>
+</html>

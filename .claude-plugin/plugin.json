@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "handwriting-md",
+  "displayName": "Handwriting",
+  "version": "0.1.0",
+  "description": "Give your agent letters, words or a sentence, get practice sheets to trace and write. One HTML file, print-ready, with themes. Install: /plugin marketplace add isatimur/handwriting-md.",
+  "author": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "homepage": "https://isatimur.github.io/handwriting-md/",
+  "repository": "https://github.com/isatimur/handwriting-md",
+  "license": "MIT",
+  "keywords": ["print", "html", "pdf", "agent-skill", "claude-code", "claude-skill"]
+}

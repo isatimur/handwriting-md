@@ -1,0 +1,19 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/handwriting-md/main/schema/handwriting-md.schema.json",
+  "title": "カタカナの ことば",
+  "name": "さくら",
+  "script": "katakana",
+  "level": "words",
+  "size": "large",
+  "lines": [
+    "ネコ",
+    "イヌ",
+    "パン",
+    "ミルク",
+    "バナナ",
+    "トマト"
+  ],
+  "theme": "notebook",
+  "paper": "a4",
+  "lang": "ja"
+}

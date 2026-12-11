@@ -1,0 +1,15 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/handwriting-md/main/schema/handwriting-md.schema.json",
+  "title": "Το αλφάβητο",
+  "name": "Νίκος",
+  "script": "greek",
+  "level": "letters",
+  "size": "medium",
+  "lines": [
+    "Αα Ββ Γγ Δδ Εε Ζζ Ηη Θθ Ιι Κκ Λλ Μμ",
+    "Νν Ξξ Οο Ππ Ρρ Σσ Ττ Υυ Φφ Χχ Ψψ Ωω"
+  ],
+  "theme": "meadow",
+  "paper": "a4",
+  "lang": "el"
+}

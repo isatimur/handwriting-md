@@ -1,0 +1,15 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/handwriting-md/main/schema/handwriting-md.schema.json",
+  "title": "あ行 と か行",
+  "name": "はると",
+  "script": "hiragana",
+  "level": "letters",
+  "size": "medium",
+  "lines": [
+    "あ い う え お",
+    "か き く け こ"
+  ],
+  "theme": "crayon",
+  "paper": "a4",
+  "lang": "ja"
+}

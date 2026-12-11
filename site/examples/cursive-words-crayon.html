@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weather words</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playwrite+US+Trad:wght@100..400&amp;family=Baloo+2:wght@500..800&amp;family=Noto+Sans:wght@400..800&amp;display=swap">
+<style>
+@page{size:210mm 297mm;margin:0}
+:root{--page-w:210mm;--page-h:297mm}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#e6e9ee;min-height:100vh;display:flex;flex-wrap:wrap;gap:32px;justify-content:center;align-items:flex-start;padding:32px 16px}
+.sheet{position:relative;flex:none;width:var(--w);height:var(--h);overflow:hidden;display:flex;flex-direction:column;
+  padding:13mm 15mm 10mm;background:var(--paper,#fff);color:var(--ink,#1a1a1a);
+  box-shadow:0 1px 2px rgba(0,0,0,.08),0 14px 36px rgba(0,0,0,.14);break-after:page;break-inside:avoid}
+.sheet:last-of-type{break-after:auto}
+.sheet-head{flex:none;height:27mm;display:flex;flex-direction:column;position:relative}
+.head-top{display:flex;align-items:baseline;justify-content:space-between;gap:6mm}
+.sheet-title{font-size:17pt;line-height:1.15;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;padding-block:.5mm}
+.sheet-kind{flex:none;font-size:9pt;white-space:nowrap}
+.head-fields{display:flex;gap:8mm;margin-top:auto;padding-bottom:5mm;font-size:9pt}
+.field{display:flex;align-items:baseline;gap:2mm;flex:3 1 0;min-width:0}
+.field-date{flex:2 1 0}
+.field-label{flex:none}
+.field-line{flex:1 1 auto;min-width:0;height:6.5mm;border-bottom:.25mm solid currentColor;display:flex;align-items:flex-end;overflow:hidden}
+.field-value{font-family:var(--script-font),sans-serif;font-weight:var(--script-weight);font-size:13pt;line-height:1.1;padding-inline:1.5mm;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rows{flex:1 1 auto;min-height:0;position:relative}
+.row{display:block;position:relative}
+.row-svg{display:block;overflow:hidden}
+.sheet-foot{flex:none;height:9mm;display:flex;align-items:flex-end;justify-content:space-between;gap:6mm;font-size:7.5pt;white-space:nowrap}
+.glyph{font-family:var(--script-font),sans-serif;font-weight:var(--script-weight)}
+.model{fill:var(--ink,#1a1a1a)}
+.trace{fill:var(--trace-fill,var(--paper,#fff));stroke:var(--trace,#4a4f57);stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill}
+.fade-2{opacity:.8}.fade-3{opacity:.62}.fade-4{opacity:.48}.fade-5{opacity:.38}
+.g{fill:none;stroke:var(--guide,#8fa3b8);stroke-width:.25}
+.g-asc{stroke-dasharray:1.8 1.3}
+.g-xh{stroke-dasharray:.01 1.1;stroke-linecap:round;stroke-width:.4}
+.g-base{stroke:var(--base,#4a5d73);stroke-width:.4}
+.g-desc{stroke-width:.18}
+.g-lim{stroke-dasharray:1.8 1.3;stroke-width:.2}
+.z{fill:none}
+.band{fill:var(--band,#eef3f8)}
+.cell{fill:var(--cell,#fff);stroke:var(--base,#4a5d73);stroke-width:.35}
+.cross{fill:none;stroke:var(--guide,#8fa3b8);stroke-width:.2;stroke-dasharray:1 1}
+.no{font-size:3.1px;fill:var(--base,#4a5d73);text-anchor:middle}
+.no-badge{fill:none}
+.lbl{font-size:2.15px;fill:var(--base,#4a5d73)}
+.preview{display:flex;flex-direction:column;align-items:center;gap:12px}
+.preview .sheet{zoom:.5}
+.preview figcaption{font:500 14px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c}
+.preview figcaption span{color:#5f6368;font-weight:400}
+@media print{
+  html,body{width:var(--page-w)}
+  body{background:none;padding:0;display:block;min-height:0}
+  .sheet{box-shadow:none}
+  .preview .sheet{zoom:1}
+  .preview figcaption{display:none}
+}
+
+.theme-crayon{--paper:#fff;--ink:#22223b;--trace:#3c3c58;--guide:#b9bdd0;--base:#0e9aa7;--band:#fff3b8;--cell:#fff;
+  font-family:"Baloo 2","Noto Sans",var(--script-font),"Arial Rounded MT Bold",sans-serif;color:#22223b}
+.theme-crayon .head-top{align-items:center}
+.theme-crayon .sheet-title{background:#ff5a4f;color:#fff;font-weight:800;font-size:17pt;line-height:1.2;padding:1.2mm 5mm .6mm;border-radius:3.5mm 3.5mm 3.5mm .8mm;box-shadow:1.2mm 1.2mm 0 #22223b}
+.theme-crayon .sheet-kind{font-weight:700;font-size:9.5pt;color:#22223b;background:#ffe26a;padding:.6mm 3.2mm .1mm;border-radius:5mm;border:.35mm solid #22223b}
+.theme-crayon .head-fields{font-weight:700;color:#0e9aa7;padding-bottom:4.5mm}
+.theme-crayon .field-line{border-bottom:.6mm dashed #0e9aa7;height:6mm}
+.theme-crayon .field-date .field-line{border-bottom-color:#7a4fd6}
+.theme-crayon .field-date .field-label{color:#7a4fd6}
+.theme-crayon .field-value{color:#22223b}
+.theme-crayon .z-xh{fill:#fff3b8}
+.theme-crayon .g{stroke-width:.4}
+.theme-crayon .g-asc{stroke:#7a4fd6;stroke-dasharray:2.4 1.6;stroke-width:.35}
+.theme-crayon .g-xh{stroke:#e2b100;stroke-dasharray:none;stroke-width:.3}
+.theme-crayon .g-base{stroke:#0e9aa7;stroke-width:.7}
+.theme-crayon .g-desc{stroke:#b9bdd0;stroke-width:.3;stroke-dasharray:.01 1.2;stroke-linecap:round}
+.theme-crayon .g-lim{stroke:#7a4fd6;stroke-width:.3}
+.theme-crayon .cell{stroke:#0e9aa7;stroke-width:.6}
+.theme-crayon .cross{stroke:#e2b100;stroke-width:.3}
+.theme-crayon .no-badge{fill:#0e9aa7;r:3.3px}
+.theme-crayon .row:nth-child(3n+2) .no-badge{fill:#ff5a4f}
+.theme-crayon .row:nth-child(3n) .no-badge{fill:#7a4fd6}
+.theme-crayon .no{font-family:"Baloo 2",sans-serif;font-weight:800;fill:#fff;font-size:3.6px}
+.theme-crayon .lbl{font-family:"Baloo 2",sans-serif;font-weight:700;fill:#0e9aa7;font-size:2.3px}
+.theme-crayon .sheet-foot{font-weight:700;color:#0e9aa7}
+
+</style>
+</head>
+<body>
+<section class="sheet theme-crayon guide-lines" lang="en" dir="ltr" data-script="latin-cursive" style="--w:210mm;--h:297mm;--script-font:'Playwrite US Trad';--script-weight:400">
+<header class="sheet-head">
+<div class="head-top"><h1 class="sheet-title" dir="auto"><span>Weather words</span></h1><p class="sheet-kind">Practice sheet</p></div>
+<div class="head-fields"><p class="field field-name"><span class="field-label">Name</span><span class="field-line"><span class="field-value" dir="auto">Theo</span></span></p><p class="field field-date"><span class="field-label">Date</span><span class="field-line"></span></p></div>
+</header>
+<div class="rows">
+<div class="row row-copy" style="height:23.278mm"><svg class="row-svg" width="180mm" height="21.778mm" viewBox="0 0 180 21.778"><rect class="z z-asc" x="13" y="1.2" width="167" height="5.908"/><rect class="z z-xh" x="13" y="7.108" width="167" height="6"/><rect class="z z-desc" x="13" y="13.108" width="167" height="6.127"/><line class="g g-asc" x1="13" x2="180" y1="1.2" y2="1.2"/><line class="g g-xh" x1="13" x2="180" y1="7.108" y2="7.108"/><line class="g g-base" x1="13" x2="180" y1="13.108" y2="13.108"/><line class="g g-desc" x1="13" x2="180" y1="19.235" y2="19.235"/><text class="lbl" x="10.4" y="1.9" text-anchor="end">ascender</text><text class="lbl" x="10.4" y="7.808" text-anchor="end">x-height</text><text class="lbl" x="10.4" y="13.808" text-anchor="end">baseline</text><text class="glyph model" x="15" y="13.108" font-size="11.561" data-max="29.711">sun</text><text class="glyph trace fade-1" x="47.601" y="13.108" font-size="11.561" data-max="29.711" stroke-width="0.694" stroke-dasharray="0.01 1.006">sun</text><text class="glyph trace fade-2" x="80.202" y="13.108" font-size="11.561" data-max="29.711" stroke-width="0.694" stroke-dasharray="0.01 1.006">sun</text></svg></div>
+<div class="row row-copy" style="height:23.278mm"><svg class="row-svg" width="180mm" height="21.778mm" viewBox="0 0 180 21.778"><rect class="z z-asc" x="13" y="1.2" width="167" height="5.908"/><rect class="z z-xh" x="13" y="7.108" width="167" height="6"/><rect class="z z-desc" x="13" y="13.108" width="167" height="6.127"/><line class="g g-asc" x1="13" x2="180" y1="1.2" y2="1.2"/><line class="g g-xh" x1="13" x2="180" y1="7.108" y2="7.108"/><line class="g g-base" x1="13" x2="180" y1="13.108" y2="13.108"/><line class="g g-desc" x1="13" x2="180" y1="19.235" y2="19.235"/><circle class="no-badge" cx="5" cy="10.108" r="3.1"/><text class="no" x="5" y="11.208">2</text><text class="glyph model" x="15" y="13.108" font-size="11.561" data-max="37.11">moon</text><text class="glyph trace fade-1" x="55" y="13.108" font-size="11.561" data-max="37.11" stroke-width="0.694" stroke-dasharray="0.01 1.006">moon</text><text class="glyph trace fade-2" x="95" y="13.108" font-size="11.561" data-max="37.11" stroke-width="0.694" stroke-dasharray="0.01 1.006">moon</text></svg></div>
+<div class="row row-copy" style="height:23.278mm"><svg class="row-svg" width="180mm" height="21.778mm" viewBox="0 0 180 21.778"><rect class="z z-asc" x="13" y="1.2" width="167" height="5.908"/><rect class="z z-xh" x="13" y="7.108" width="167" height="6"/><rect class="z z-desc" x="13" y="13.108" width="167" height="6.127"/><line class="g g-asc" x1="13" x2="180" y1="1.2" y2="1.2"/><line class="g g-xh" x1="13" x2="180" y1="7.108" y2="7.108"/><line class="g g-base" x1="13" x2="180" y1="13.108" y2="13.108"/><line class="g g-desc" x1="13" x2="180" y1="19.235" y2="19.235"/><circle class="no-badge" cx="5" cy="10.108" r="3.1"/><text class="no" x="5" y="11.208">3</text><text class="glyph model" x="15" y="13.108" font-size="11.561" data-max="37.11">rain</text><text class="glyph trace fade-1" x="55" y="13.108" font-size="11.561" data-max="37.11" stroke-width="0.694" stroke-dasharray="0.01 1.006">rain</text><text class="glyph trace fade-2" x="95" y="13.108" font-size="11.561" data-max="37.11" stroke-width="0.694" stroke-dasharray="0.01 1.006">rain</text></svg></div>
+<div class="row row-copy" style="height:23.278mm"><svg class="row-svg" width="180mm" height="21.778mm" viewBox="0 0 180 21.778"><rect class="z z-asc" x="13" y="1.2" width="167" height="5.908"/><rect class="z z-xh" x="13" y="7.108" width="167" height="6"/><rect class="z z-desc" x="13" y="13.108" width="167" height="6.127"/><line class="g g-asc" x1="13" x2="180" y1="1.2" y2="1.2"/><line class="g g-xh" x1="13" x2="180" y1="7.108" y2="7.108"/><line class="g g-base" x1="13" x2="180" y1="13.108" y2="13.108"/><line class="g g-desc" x1="13" x2="180" y1="19.235" y2="19.235"/><circle class="no-badge" cx="5" cy="10.108" r="3.1"/><text class="no" x="5" y="11.208">4</text><text class="glyph model" x="15" y="13.108" font-size="11.561" data-max="44.509">cloud</text><text class="glyph trace fade-1" x="62.399" y="13.108" font-size="11.561" data-max="44.509" stroke-width="0.694" stroke-dasharray="0.01 1.006">cloud</text></svg></div>
+<div class="row row-copy" style="height:23.278mm"><svg class="row-svg" width="180mm" height="21.778mm" viewBox="0 0 180 21.778"><rect class="z z-asc" x="13" y="1.2" width="167" height="5.908"/><rect class="z z-xh" x="13" y="7.108" width="167" height="6"/><rect class="z z-desc" x="13" y="13.108" width="167" height="6.127"/><line class="g g-asc" x1="13" x2="180" y1="1.2" y2="1.2"/><line class="g g-xh" x1="13" x2="180" y1="7.108" y2="7.108"/><line class="g g-base" x1="13" x2="180" y1="13.108" y2="13.108"/><line class="g g-desc" x1="13" x2="180" y1="19.235" y2="19.235"/><circle class="no-badge" cx="5" cy="10.108" r="3.1"/><text class="no" x="5" y="11.208">5</text><text class="glyph model" x="15" y="13.108" font-size="11.561" data-max="37.11">wind</text><text class="glyph trace fade-1" x="55" y="13.108" font-size="11.561" data-max="37.11" stroke-width="0.694" stroke-dasharray="0.01 1.006">wind</text><text class="glyph trace fade-2" x="95" y="13.108" font-size="11.561" data-max="37.11" stroke-width="0.694" stroke-dasharray="0.01 1.006">wind</text></svg></div>
+<div class="row row-copy" style="height:23.278mm"><svg class="row-svg" width="180mm" height="21.778mm" viewBox="0 0 180 21.778"><rect class="z z-asc" x="13" y="1.2" width="167" height="5.908"/><rect class="z z-xh" x="13" y="7.108" width="167" height="6"/><rect class="z z-desc" x="13" y="13.108" width="167" height="6.127"/><line class="g g-asc" x1="13" x2="180" y1="1.2" y2="1.2"/><line class="g g-xh" x1="13" x2="180" y1="7.108" y2="7.108"/><line class="g g-base" x1="13" x2="180" y1="13.108" y2="13.108"/><line class="g g-desc" x1="13" x2="180" y1="19.235" y2="19.235"/><circle class="no-badge" cx="5" cy="10.108" r="3.1"/><text class="no" x="5" y="11.208">6</text><text class="glyph model" x="15" y="13.108" font-size="11.561" data-max="37.11">snow</text><text class="glyph trace fade-1" x="55" y="13.108" font-size="11.561" data-max="37.11" stroke-width="0.694" stroke-dasharray="0.01 1.006">snow</text><text class="glyph trace fade-2" x="95" y="13.108" font-size="11.561" data-max="37.11" stroke-width="0.694" stroke-dasharray="0.01 1.006">snow</text></svg></div>
+<div class="row row-copy" style="height:23.278mm"><svg class="row-svg" width="180mm" height="21.778mm" viewBox="0 0 180 21.778"><rect class="z z-asc" x="13" y="1.2" width="167" height="5.908"/><rect class="z z-xh" x="13" y="7.108" width="167" height="6"/><rect class="z z-desc" x="13" y="13.108" width="167" height="6.127"/><line class="g g-asc" x1="13" x2="180" y1="1.2" y2="1.2"/><line class="g g-xh" x1="13" x2="180" y1="7.108" y2="7.108"/><line class="g g-base" x1="13" x2="180" y1="13.108" y2="13.108"/><line class="g g-desc" x1="13" x2="180" y1="19.235" y2="19.235"/><circle class="no-badge" cx="5" cy="10.108" r="3.1"/><text class="no" x="5" y="11.208">7</text><text class="glyph model" x="15" y="13.108" font-size="11.561" data-max="44.509">storm</text><text class="glyph trace fade-1" x="62.399" y="13.108" font-size="11.561" data-max="44.509" stroke-width="0.694" stroke-dasharray="0.01 1.006">storm</text></svg></div>
+<div class="row row-copy" style="height:23.278mm"><svg class="row-svg" width="180mm" height="21.778mm" viewBox="0 0 180 21.778"><rect class="z z-asc" x="13" y="1.2" width="167" height="5.908"/><rect class="z z-xh" x="13" y="7.108" width="167" height="6"/><rect class="z z-desc" x="13" y="13.108" width="167" height="6.127"/><line class="g g-asc" x1="13" x2="180" y1="1.2" y2="1.2"/><line class="g g-xh" x1="13" x2="180" y1="7.108" y2="7.108"/><line class="g g-base" x1="13" x2="180" y1="13.108" y2="13.108"/><line class="g g-desc" x1="13" x2="180" y1="19.235" y2="19.235"/><circle class="no-badge" cx="5" cy="10.108" r="3.1"/><text class="no" x="5" y="11.208">8</text><text class="glyph model" x="15" y="13.108" font-size="11.561" data-max="44.509">frost</text><text class="glyph trace fade-1" x="62.399" y="13.108" font-size="11.561" data-max="44.509" stroke-width="0.694" stroke-dasharray="0.01 1.006">frost</text></svg></div>
+</div>
+<footer class="sheet-foot"><span class="foot-left">Latin cursive</span><span class="foot-right"></span></footer>
+</section>
+<script>(function(){function fit(){var min=1;document.querySelectorAll('text[data-max]').forEach(function(t){var fs=t.getAttribute('data-fs');if(!fs){fs=t.getAttribute('font-size');t.setAttribute('data-fs',fs);}t.setAttribute('font-size',fs);var w=t.getComputedTextLength(),max=+t.getAttribute('data-max');if(w>max){var s=Math.floor(max/w*1000)/1000;t.setAttribute('font-size',(fs*s).toFixed(3));if(s<min)min=s;}});var r=document.documentElement;r.setAttribute('data-min-scale',String(min));r.setAttribute('data-fit',min<0.5?'overflow':'ok');}
+function go(){if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);else fit();}
+go();addEventListener('load',go);addEventListener('beforeprint',fit);})();</script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/handwriting-md/main/schema/handwriting-md.schema.json",
+  "title": "حروف الباء إلى الدال",
+  "name": "ليلى",
+  "script": "arabic",
+  "level": "letters",
+  "size": "large",
+  "lines": [
+    "ب ت ث ج ح خ د"
+  ],
+  "theme": "meadow",
+  "paper": "a4",
+  "lang": "ar"
+}

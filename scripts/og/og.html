@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Handwriting social preview</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400..700&amp;family=Nunito:wght@400..800&amp;display=swap">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1280px; height: 640px; overflow: hidden; }
+  body { color: #14294d; font-family: "Nunito", "Segoe UI", system-ui, sans-serif; position: relative;
+    background-color: #d9eafa;
+    background-image:
+      linear-gradient(90deg, transparent 43px, #f29bb0 43px, #f29bb0 45px, transparent 45px),
+      repeating-linear-gradient(to bottom, transparent 0, transparent 34px, rgba(92, 156, 219, .34) 34px, rgba(92, 156, 219, .34) 36px); }
+  .marker { background: linear-gradient(transparent 0, transparent 80%, #ffd24a 80%, #ffd24a 93%, transparent 93%); padding: 0 .08em; margin: 0 -.08em; }
+  .copy { position: absolute; left: 84px; top: 44px; bottom: 52px; width: 560px; display: flex; flex-direction: column; }
+  .name { font: 600 34px/1.2 "Fredoka", sans-serif; align-self: flex-start; }
+  h1 { font-family: "Fredoka", sans-serif; font-weight: 600; font-size: 104px; line-height: 1.04; letter-spacing: -.015em; margin-top: auto; }
+  p { font-size: 29px; line-height: 1.36; margin-top: 26px; max-width: 540px; }
+  .tags { font: 500 22px/1 "Fredoka", sans-serif; display: flex; gap: 14px; margin-top: 30px; margin-bottom: auto; }
+  .tags span { border: 2px solid #14294d; padding: 9px 16px; border-radius: 10px; background: rgba(255, 255, 255, .7); }
+  .tags span:first-child { background: #ffd24a; border-color: #ffd24a; }
+  .sheet { position: absolute; width: 400px; background: #fff; box-shadow: 0 2px 4px rgba(20, 41, 77, .12), 0 30px 54px -12px rgba(20, 41, 77, .36); }
+  .back { right: -40px; top: 26px; transform: rotate(5deg); }
+  .front { right: 250px; top: 86px; transform: rotate(-3deg); }
+</style>
+</head>
+<body>
+  <div class="copy">
+    <div class="name"><span class="marker">handwriting-md</span></div>
+    <h1>Trace it, then <span class="marker">write.</span></h1>
+    <p>Give your agent letters, words or a sentence, get practice sheets to trace and write.</p>
+    <div class="tags"><span>agent skill</span><span>9 scripts</span><span>5 themes</span></div>
+  </div>
+  <img class="sheet back" src="../../site/shots/hero-arabic-letters.jpg" alt="">
+  <img class="sheet front" src="../../site/shots/hero-first-letters.jpg" alt="">
+</body>
+</html>

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/handwriting-md/main/schema/handwriting-md.schema.json",
+  "title": "Weather words",
+  "name": "Theo",
+  "script": "latin-cursive",
+  "level": "words",
+  "size": "medium",
+  "lines": [
+    "sun",
+    "moon",
+    "rain",
+    "cloud",
+    "wind",
+    "snow",
+    "storm",
+    "frost"
+  ],
+  "theme": "primer",
+  "paper": "a4",
+  "lang": "en"
+}

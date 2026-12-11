@@ -1,0 +1,92 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/isatimur/handwriting-md/main/schema/handwriting-md.schema.json",
+  "title": "Handwriting practice sheet",
+  "description": "One practice sheet: lines of text in one script, rendered as rows to trace and write.",
+  "type": "object",
+  "required": [
+    "script",
+    "lines"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string",
+      "maxLength": 60,
+      "description": "The heading of the sheet. Default: the name of the script."
+    },
+    "name": {
+      "type": "string",
+      "maxLength": 40,
+      "description": "The child's name, written on the Name line. Leave it out for an empty line."
+    },
+    "script": {
+      "enum": [
+        "latin-print",
+        "latin-cursive",
+        "cyrillic-print",
+        "cyrillic-cursive",
+        "greek",
+        "arabic",
+        "hebrew",
+        "hiragana",
+        "katakana"
+      ],
+      "description": "The writing system. It sets the teaching face, the guide lines and the direction."
+    },
+    "level": {
+      "enum": [
+        "letters",
+        "words",
+        "sentences"
+      ],
+      "default": "letters",
+      "description": "letters: one row per letter or letter pair, split at spaces. words: one row per line. sentences: a model row, a trace row and an empty row per line."
+    },
+    "size": {
+      "enum": [
+        "small",
+        "medium",
+        "large",
+        "xlarge"
+      ],
+      "description": "Height of the small letters: 4, 6, 9 or 13 mm. Kana squares: 11, 15, 20 or 26 mm. Default: large for letters, medium for words and sentences."
+    },
+    "lines": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 40,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 120
+      },
+      "description": "The text to practise, one entry per line."
+    },
+    "theme": {
+      "enum": [
+        "notebook",
+        "primer",
+        "meadow",
+        "crayon",
+        "ink"
+      ],
+      "default": "notebook"
+    },
+    "paper": {
+      "enum": [
+        "a4",
+        "letter"
+      ],
+      "default": "a4"
+    },
+    "lang": {
+      "type": "string",
+      "pattern": "^[A-Za-z]{2,3}(-[A-Za-z0-9]{2,8})*$",
+      "description": "BCP 47 language tag for the header words (Name, Date). Default: the usual language of the script."
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace-manifest.json",
+  "name": "handwriting-md",
+  "owner": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "description": "Give your agent letters, words or a sentence, get practice sheets to trace and write. Install via /plugin marketplace add isatimur/handwriting-md or npx skills add isatimur/handwriting-md.",
+  "plugins": [
+    {
+      "name": "handwriting-md",
+      "source": "./",
+      "description": "handwriting-md skill: rough notes → JSON → validate → theme previews → one print-ready HTML file.",
+      "homepage": "https://isatimur.github.io/handwriting-md/",
+      "license": "MIT",
+      "keywords": ["print", "html", "pdf", "agent-skill"]
+    }
+  ]
+}
