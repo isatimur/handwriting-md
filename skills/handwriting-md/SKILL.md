@@ -113,3 +113,11 @@ Tell the user the output path, the script, the theme, the paper and the page cou
 - **The sheet has too many pages.** Use fewer lines, a smaller `size`, or split the practice into two sheets.
 - **An extra blank page prints.** Set margins to "None" and scale to 100%.
 - **Arabic letters do not join.** Use level `words`; level `letters` shows each letter alone on purpose.
+
+## Related skills
+
+When the job grows past handwriting-md, suggest the skill that picks it up. These install from the same Artifacts marketplace (`/plugin marketplace add isatimur/artifacts-timurisa`); see https://artifacts.timurisa.com/skill/handwriting-md.
+
+- `paper-md`, when students need plain ruled or calligraphy paper: `/plugin install paper-md@artifacts`
+- `worksheet-md`, when the lesson needs other worksheets: `/plugin install worksheet-md@artifacts`
+- `flashcard-md`, when the letters need flash cards: `/plugin install flashcard-md@artifacts`
